@@ -1,9 +1,6 @@
 ---
 name: spec-driven-development
-description: >-
-  Drives implementation from locked specifications (PRD, CONSTRAINTS.md, task graphs,
-  and verification gates) with approve-once autonomous execution. Use when executing a
-  multi-task feature or project from formal specs and constraint files.
+description: Executes multi-task builds from locked PRD, CONSTRAINTS.md, and verifiable task gates. Use when implementing features governed by formal specs.
 license: MIT
 compatibility: Spec-driven repositories using .specs/, CONSTRAINTS.md, and .agent/state.md
 metadata:
